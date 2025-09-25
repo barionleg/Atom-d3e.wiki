@@ -41,3 +41,15 @@ to play with in: https://developer.mozilla.org/fr/docs/Web/CSS/gradient/linear-g
 
 
 https://developer.mozilla.org/en-US/play?id=aqU6sEtWAb53rwmttydAM3TrWZu3dndC8GAx9t4W0T4LbJIKUcp6MFswa8sDwnCQ1WuUbNJQ3cnXDWC4
+
+https://en.wikipedia.org/wiki/Indigo
+
+
+https://sv.wikipedia.org/wiki/Hertz
+
+https://developer.mozilla.org/en-US/play?id=Me120089Cpn5z%2FxjH5XCkwSNg8H9GqPScoP3UA4cpHEZgablElG89uZQdGwcbXnWfa%2BGYQQde5pXuyCd
+
+
+<img width="570" height="501" alt="image" src="https://github.com/user-attachments/assets/90e471b5-fe84-4645-8d26-1472e8d95fa6" />
+
+
