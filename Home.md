@@ -5,6 +5,17 @@ materiell lokalt:  E:\Users\**\Desktop\pootable\ptable\ptable.com\wiki\compounds
 
 L:\Clones_github\Atom-d3e\Atom-d3e-main\Atom-d3e-main
 
+[Speed of sound in air is 340 ms−1 and in water 1486ms−1. A bat emits ultrasonic sound of frequency 1000 kHz in air. If the sound meets a water surface, what is the wavelength of (a) the reflected sound, (b) the transmitted sound ? Speed of sound in air is 340 ms−1, and in water 1486 ms−1.](https://www.google.com/search?q=340+m.s%E2%88%921&sourceid=chrome&ie=UTF-8)
+
+[101 325 па в бар](https://www.google.com/search?q=101+325+%D0%BF%D0%B0+%D0%B2+%D0%B1%D0%B0%D1%80&sca_esv=d2ab6361f8823ac8&sxsrf=AE3TifOHzbDW40sHN6ejuO23U2Z0gG6rNg%3A1758822434978&ei=IoDVaMq3O5iZkdUPkOKRaQ&oq=101325+%D0%9F%D0%B0+&gs_lp=Egxnd3Mtd2l6LXNlcnAiDDEwMTMyNSDQn9CwICoCCAcyBhAAGBYYHjIGEAAYFhgeMgYQABgWGB4yBhAAGBYYHjIGEAAYFhgeMgYQABgWGB4yBhAAGBYYHjIGEAAYFhgeMggQABiABBiiBDIFEAAY7wVIq0tQ9gVY9gVwAngBkAEAmAE_oAE_qgEBMbgBAcgBAPgBAZgCA6ACc8ICChAAGLADGNYEGEeYAwCIBgGQBgiSBwEzoAeIBbIHATG4B1TCBwMzLTPIBys&sclient=gws-wiz-serp)
+
+#  [Скорость звука 0 °C, 101325 Па = 1 bar](https://www.google.com/search?num=12&sca_esv=d2ab6361f8823ac8&sxsrf=AE3TifOHI7fRURkEU7Qa-Ij41beSnfZaSQ:1758822420114&q=%D1%81%D0%BA%D0%BE%D1%80%D0%BE%D1%81%D1%82%D1%8C+%D0%B7%D0%B2%D1%83%D0%BA%D0%B0&source=lnms&fbs=AIIjpHw2KGh6wpocn18KLjPMw8n5hbs_MEok0im-cglyXMxaETIK04MGEaXkVhQ54G0n5H9bx5Te7rz64Ziwgy75wwdxwi1gWnRJHf2mjeX3blD6CXvXs5dr7sT6Foiwu_X2fHwpvsFZxlsEqfZ5xa1a-sPfYRf41tGZ6e15sYwVYQopqEPjeF0amWomPG4MZWIt-89O1aEd&sa=X&ved=2ahUKEwifs8uMvPSPAxWnVqQEHeGPFNcQ0pQJegQIEBAB&biw=1366&bih=607&dpr=1)
+
+https://ru.wikipedia.org/wiki/Скорость_звука
+
+<img width="330" height="336" alt="image" src="https://github.com/user-attachments/assets/7e8b6576-d491-4ebb-8d75-469c061fa145" />
+
+
 
 https://barionleg.github.io/Atom-d3e/index.html
 
