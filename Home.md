@@ -52,4 +52,15 @@ https://developer.mozilla.org/en-US/play?id=Me120089Cpn5z%2FxjH5XCkwSNg8H9GqPSco
 
 <img width="570" height="501" alt="image" src="https://github.com/user-attachments/assets/90e471b5-fe84-4645-8d26-1472e8d95fa6" />
 
+[transition: opacity 0.2s ease;](https://www.google.com/search?q=transition%3A+opacity+0.2s+ease%3B&sourceid=chrome&ie=UTF-8)
+
+https://developer.mozilla.org/en-US/docs/Web/CSS/transition
+
+https://doc.qt.io/qt-6/qml-qt5compat-graphicaleffects-lineargradient.html
+
+<img width="358" height="389" alt="image" src="https://github.com/user-attachments/assets/ccbcad78-638c-4f7d-97d4-6c4ac854645c" />
+
+https://doc.qt.io/qt-6/qml-qtqml-qt.html
+
+
 
