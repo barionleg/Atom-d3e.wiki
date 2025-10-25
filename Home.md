@@ -79,4 +79,9 @@ https://doc.qt.io/qt-6/qml-qt5compat-graphicaleffects-lineargradient.html
 https://doc.qt.io/qt-6/qml-qtqml-qt.html
 
 
+https://en.wikipedia.org/wiki/Ionic_radius
+
+<img width="330" height="287" alt="image" src="https://github.com/user-attachments/assets/95fd438d-1ccd-4929-ace4-840a0bda37d1" />
+
+
 
