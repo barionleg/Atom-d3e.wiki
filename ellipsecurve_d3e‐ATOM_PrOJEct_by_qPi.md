@@ -66,3 +66,9 @@ gitbook kodtid {kodтiд who knows d'wÅRdginal Pycckuü = Physic Chemie Ski Р�
 ![6_e_Aibolem_AAA_ISOCAUNUC_SI_ARg8_DAP_Golden_Age](https://github.com/user-attachments/assets/b0825709-5236-4489-9880-20ebb5a15bb8)
 
 
+# pulsing atom
+
+https://youtu.be/SYy2RMxNYAU
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/78b670d8-c1c1-4fe4-a004-9ab3377eb2ff" />
+
